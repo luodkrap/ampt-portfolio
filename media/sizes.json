@@ -1,0 +1,1082 @@
+{
+"brand/deck_01-1600.webp": [
+1600,
+900
+],
+"brand/deck_01-800.webp": [
+800,
+450
+],
+"brand/deck_05-1600.webp": [
+1600,
+900
+],
+"brand/deck_05-800.webp": [
+800,
+450
+],
+"brand/deck_10-1600.webp": [
+1600,
+900
+],
+"brand/deck_10-800.webp": [
+800,
+450
+],
+"brand/deck_12-1600.webp": [
+1600,
+900
+],
+"brand/deck_12-800.webp": [
+800,
+450
+],
+"brand/deck_13-1600.webp": [
+1600,
+900
+],
+"brand/deck_13-800.webp": [
+800,
+450
+],
+"brand/deck_24-1600.webp": [
+1600,
+900
+],
+"brand/deck_24-800.webp": [
+800,
+450
+],
+"brand/use_case-1080.webp": [
+1080,
+720
+],
+"brand/use_case-640.webp": [
+640,
+427
+],
+"brand/use_ui-1260.webp": [
+1260,
+840
+],
+"brand/use_ui-640.webp": [
+640,
+427
+],
+"ext/a1-1200.webp": [
+1200,
+800
+],
+"ext/a1-640.webp": [
+640,
+427
+],
+"ext/a1_gpt-1200.webp": [
+1200,
+797
+],
+"ext/a1_gpt-640.webp": [
+640,
+425
+],
+"ext/a1_nbp-1200.webp": [
+1200,
+800
+],
+"ext/a1_nbp-640.webp": [
+640,
+427
+],
+"ext/a2-1200.webp": [
+1200,
+800
+],
+"ext/a2-640.webp": [
+640,
+427
+],
+"ext/b1-1200.webp": [
+1200,
+800
+],
+"ext/b1-640.webp": [
+640,
+427
+],
+"ext/b1_gpt-1200.webp": [
+1200,
+797
+],
+"ext/b1_gpt-640.webp": [
+640,
+425
+],
+"ext/b1_nbp-1200.webp": [
+1200,
+800
+],
+"ext/b1_nbp-640.webp": [
+640,
+427
+],
+"ext/b2-1200.webp": [
+1200,
+800
+],
+"ext/b2-640.webp": [
+640,
+427
+],
+"ext/b2_gpt-1200.webp": [
+1200,
+797
+],
+"ext/b2_gpt-640.webp": [
+640,
+425
+],
+"ext/b2_nbp-1200.webp": [
+1200,
+800
+],
+"ext/b2_nbp-640.webp": [
+640,
+427
+],
+"ext/b3-1200.webp": [
+1200,
+800
+],
+"ext/b3-640.webp": [
+640,
+427
+],
+"ext/c1-1200.webp": [
+1200,
+800
+],
+"ext/c1-640.webp": [
+640,
+427
+],
+"ext/c1_gpt-1200.webp": [
+1200,
+797
+],
+"ext/c1_gpt-640.webp": [
+640,
+425
+],
+"ext/c1_nbp-1200.webp": [
+1200,
+800
+],
+"ext/c1_nbp-640.webp": [
+640,
+427
+],
+"ext/c2-1200.webp": [
+1200,
+800
+],
+"ext/c2-640.webp": [
+640,
+427
+],
+"ext/d1-1200.webp": [
+1200,
+800
+],
+"ext/d1-640.webp": [
+640,
+427
+],
+"ext/ref-1200.webp": [
+1200,
+800
+],
+"ext/ref-640.webp": [
+640,
+427
+],
+"film/ad_s04-1600.webp": [
+1600,
+900
+],
+"film/ad_s06-1600.webp": [
+1600,
+900
+],
+"film/ad_s07-1600.webp": [
+1600,
+900
+],
+"film/ad_s08-1600.webp": [
+1600,
+900
+],
+"film/ad_s13-1600.webp": [
+1600,
+900
+],
+"film/ad_s17-1600.webp": [
+1600,
+900
+],
+"film/bgm_s06-1280.webp": [
+1280,
+720
+],
+"film/bgm_s06-640.webp": [
+640,
+360
+],
+"film/bgm_s17-1280.webp": [
+1280,
+720
+],
+"film/bgm_s17-640.webp": [
+640,
+360
+],
+"film/frame_s01-1280.webp": [
+1280,
+720
+],
+"film/frame_s01-640.webp": [
+640,
+360
+],
+"film/frame_s02-1280.webp": [
+1280,
+720
+],
+"film/frame_s02-640.webp": [
+640,
+360
+],
+"film/frame_s03-1280.webp": [
+1280,
+720
+],
+"film/frame_s03-640.webp": [
+640,
+360
+],
+"film/frame_s04-1280.webp": [
+1280,
+720
+],
+"film/frame_s04-640.webp": [
+640,
+360
+],
+"film/frame_s05-1280.webp": [
+1280,
+720
+],
+"film/frame_s05-640.webp": [
+640,
+360
+],
+"film/frame_s06-1280.webp": [
+1280,
+720
+],
+"film/frame_s06-640.webp": [
+640,
+360
+],
+"film/frame_s07-1280.webp": [
+1280,
+720
+],
+"film/frame_s07-640.webp": [
+640,
+360
+],
+"film/frame_s08-1280.webp": [
+1280,
+720
+],
+"film/frame_s08-640.webp": [
+640,
+360
+],
+"film/frame_s09-1280.webp": [
+1280,
+720
+],
+"film/frame_s09-640.webp": [
+640,
+360
+],
+"film/frame_s10-1280.webp": [
+1280,
+720
+],
+"film/frame_s10-640.webp": [
+640,
+360
+],
+"film/frame_s11-1280.webp": [
+1280,
+720
+],
+"film/frame_s11-640.webp": [
+640,
+360
+],
+"film/frame_s12-1280.webp": [
+1280,
+720
+],
+"film/frame_s12-640.webp": [
+640,
+360
+],
+"film/frame_s13-1280.webp": [
+1280,
+720
+],
+"film/frame_s13-640.webp": [
+640,
+360
+],
+"film/frame_s14-1280.webp": [
+1280,
+720
+],
+"film/frame_s14-640.webp": [
+640,
+360
+],
+"film/frame_s16-1280.webp": [
+1280,
+720
+],
+"film/frame_s16-640.webp": [
+640,
+360
+],
+"film/frame_s17-1280.webp": [
+1280,
+720
+],
+"film/frame_s17-640.webp": [
+640,
+360
+],
+"film/lk_s07-1280.webp": [
+1280,
+720
+],
+"film/lk_s07-640.webp": [
+640,
+360
+],
+"film/panel_s01-1280.webp": [
+1280,
+720
+],
+"film/panel_s01-640.webp": [
+640,
+360
+],
+"film/panel_s02-1280.webp": [
+1280,
+720
+],
+"film/panel_s02-640.webp": [
+640,
+360
+],
+"film/panel_s03-1280.webp": [
+1280,
+720
+],
+"film/panel_s03-640.webp": [
+640,
+360
+],
+"film/panel_s04-1280.webp": [
+1280,
+720
+],
+"film/panel_s04-640.webp": [
+640,
+360
+],
+"film/panel_s05-1280.webp": [
+1280,
+720
+],
+"film/panel_s05-640.webp": [
+640,
+360
+],
+"film/panel_s06-1280.webp": [
+1280,
+720
+],
+"film/panel_s06-640.webp": [
+640,
+360
+],
+"film/panel_s07-1280.webp": [
+1280,
+720
+],
+"film/panel_s07-640.webp": [
+640,
+360
+],
+"film/panel_s08-1280.webp": [
+1280,
+720
+],
+"film/panel_s08-640.webp": [
+640,
+360
+],
+"film/panel_s09-1280.webp": [
+1280,
+720
+],
+"film/panel_s09-640.webp": [
+640,
+360
+],
+"film/panel_s10-1280.webp": [
+1280,
+720
+],
+"film/panel_s10-640.webp": [
+640,
+360
+],
+"film/panel_s11-1280.webp": [
+1280,
+720
+],
+"film/panel_s11-640.webp": [
+640,
+360
+],
+"film/panel_s12-1280.webp": [
+1280,
+720
+],
+"film/panel_s12-640.webp": [
+640,
+360
+],
+"film/panel_s13-1280.webp": [
+1280,
+720
+],
+"film/panel_s13-640.webp": [
+640,
+360
+],
+"film/panel_s14-1280.webp": [
+1280,
+720
+],
+"film/panel_s14-640.webp": [
+640,
+360
+],
+"film/panel_s16-1280.webp": [
+1280,
+720
+],
+"film/panel_s16-640.webp": [
+640,
+360
+],
+"film/panel_s17-1280.webp": [
+1280,
+720
+],
+"film/panel_s17-640.webp": [
+640,
+360
+],
+"film/poster-1100.webp": [
+1100,
+619
+],
+"film/poster-1920.webp": [
+1920,
+1080
+],
+"film/pv_s14-1280.webp": [
+1280,
+720
+],
+"film/pv_s14-640.webp": [
+640,
+360
+],
+"film/ref_hands-1280.webp": [
+1280,
+724
+],
+"film/ref_hands-640.webp": [
+640,
+362
+],
+"film/ref_props-1280.webp": [
+1280,
+724
+],
+"film/ref_props-640.webp": [
+640,
+362
+],
+"film/ref_room-1280.webp": [
+1280,
+724
+],
+"film/ref_room-640.webp": [
+640,
+362
+],
+"film/s01_a-1280.webp": [
+1280,
+720
+],
+"film/s01_a-640.webp": [
+640,
+360
+],
+"film/s05_logo-1280.webp": [
+1280,
+720
+],
+"film/s05_logo-640.webp": [
+640,
+360
+],
+"film/s11_hud-1280.webp": [
+1280,
+720
+],
+"film/s11_hud-640.webp": [
+640,
+360
+],
+"film/s14_a-1280.webp": [
+1280,
+720
+],
+"film/s14_a-640.webp": [
+640,
+360
+],
+"film/s14_b-1280.webp": [
+1280,
+720
+],
+"film/s14_b-640.webp": [
+640,
+360
+],
+"film/st_s10a-1280.webp": [
+1280,
+720
+],
+"film/st_s10a-640.webp": [
+640,
+360
+],
+"film/st_s12a-1280.webp": [
+1280,
+720
+],
+"film/st_s12a-640.webp": [
+640,
+360
+],
+"film/st_s12b-1280.webp": [
+1280,
+720
+],
+"film/st_s12b-640.webp": [
+640,
+360
+],
+"film/st_s13a-1280.webp": [
+1280,
+720
+],
+"film/st_s13a-640.webp": [
+640,
+360
+],
+"film/st_s13b-1280.webp": [
+1280,
+720
+],
+"film/st_s13b-640.webp": [
+640,
+360
+],
+"film/st_s17a-1280.webp": [
+1280,
+720
+],
+"film/st_s17a-640.webp": [
+640,
+360
+],
+"film/st_s17d-1280.webp": [
+1280,
+720
+],
+"film/st_s17d-640.webp": [
+640,
+360
+],
+"film/stage_1-1280.webp": [
+1280,
+720
+],
+"film/stage_1-640.webp": [
+640,
+360
+],
+"film/stage_2-1280.webp": [
+1280,
+720
+],
+"film/stage_2-640.webp": [
+640,
+360
+],
+"film/stage_3-1280.webp": [
+1280,
+720
+],
+"film/stage_3-640.webp": [
+640,
+360
+],
+"film/stage_4-1280.webp": [
+1280,
+720
+],
+"film/stage_4-640.webp": [
+640,
+360
+],
+"r/cmp_concept-1100.webp": [
+1100,
+626
+],
+"r/cmp_concept-2000.webp": [
+2000,
+1139
+],
+"r/cmp_real-1100.webp": [
+1100,
+626
+],
+"r/cmp_real-2000.webp": [
+2000,
+1139
+],
+"r/d_c-1600.webp": [
+1600,
+1067
+],
+"r/d_c-900.webp": [
+900,
+600
+],
+"r/d_led-1600.webp": [
+1600,
+1067
+],
+"r/d_led-900.webp": [
+900,
+600
+],
+"r/d_ui-1600.webp": [
+1600,
+1067
+],
+"r/d_ui-900.webp": [
+900,
+600
+],
+"r/door-1000.webp": [
+1000,
+667
+],
+"r/door-1800.webp": [
+1800,
+1200
+],
+"r/el_back-1000.webp": [
+1000,
+919
+],
+"r/el_back-600.webp": [
+600,
+551
+],
+"r/el_front-1000.webp": [
+1000,
+919
+],
+"r/el_front-600.webp": [
+600,
+551
+],
+"r/el_left-1000.webp": [
+1000,
+919
+],
+"r/el_left-600.webp": [
+600,
+551
+],
+"r/el_right-1000.webp": [
+1000,
+919
+],
+"r/el_right-600.webp": [
+600,
+551
+],
+"r/el_top-1000.webp": [
+1000,
+919
+],
+"r/el_top-600.webp": [
+600,
+551
+],
+"r/hero-1400.webp": [
+1400,
+933
+],
+"r/hero-2400.webp": [
+2400,
+1600
+],
+"r/heroled_base-2400.webp": [
+2400,
+1600
+],
+"r/heroled_hero-2400.webp": [
+1550,
+1018
+],
+"r/heroled_s_base-1400.webp": [
+1400,
+933
+],
+"r/heroled_s_hero-1400.webp": [
+904,
+594
+],
+"r/high-1000.webp": [
+1000,
+667
+],
+"r/high-1800.webp": [
+1800,
+1200
+],
+"r/led_base-1400.webp": [
+1400,
+933
+],
+"r/led_done-1400.webp": [
+850,
+500
+],
+"r/led_door-1400.webp": [
+850,
+500
+],
+"r/led_error-1400.webp": [
+850,
+499
+],
+"r/led_idle-1400.webp": [
+850,
+500
+],
+"r/led_run-1400.webp": [
+850,
+500
+],
+"r/led_warn-1400.webp": [
+850,
+500
+],
+"r/low-1000.webp": [
+1000,
+667
+],
+"r/low-1800.webp": [
+1800,
+1200
+],
+"r/qback-1000.webp": [
+1000,
+667
+],
+"r/qback-1800.webp": [
+1800,
+1200
+],
+"r/real-1100.webp": [
+1100,
+733
+],
+"r/real-2000.webp": [
+2000,
+1333
+],
+"r/real_front-1400.webp": [
+1400,
+933
+],
+"r/real_front-800.webp": [
+800,
+533
+],
+"sw/admin_break-1100.webp": [
+1100,
+688
+],
+"sw/admin_break-2000.webp": [
+2000,
+1250
+],
+"sw/admin_guard-1100.webp": [
+1100,
+688
+],
+"sw/admin_guard-2000.webp": [
+2000,
+1250
+],
+"sw/admin_home-1100.webp": [
+1100,
+688
+],
+"sw/admin_home-2000.webp": [
+2000,
+1250
+],
+"sw/admin_operate-1100.webp": [
+1100,
+688
+],
+"sw/admin_operate-2000.webp": [
+2000,
+1250
+],
+"sw/admin_rail-1100.webp": [
+1100,
+688
+],
+"sw/admin_rail-2000.webp": [
+2000,
+1250
+],
+"sw/admin_save-1100.webp": [
+1100,
+688
+],
+"sw/admin_save-2000.webp": [
+2000,
+1250
+],
+"sw/admin_settings-1100.webp": [
+1100,
+688
+],
+"sw/admin_settings-2000.webp": [
+2000,
+1250
+],
+"sw/admin_start-1100.webp": [
+1100,
+688
+],
+"sw/admin_start-2000.webp": [
+2000,
+1250
+],
+"sw/k6_1-500.webp": [
+500,
+600
+],
+"sw/k6_1-900.webp": [
+900,
+1081
+],
+"sw/k6_2-500.webp": [
+500,
+600
+],
+"sw/k6_2-900.webp": [
+900,
+1081
+],
+"sw/k6_3-500.webp": [
+500,
+600
+],
+"sw/k6_3-900.webp": [
+900,
+1081
+],
+"sw/k6_4-500.webp": [
+500,
+600
+],
+"sw/k6_4-900.webp": [
+900,
+1081
+],
+"sw/k6_5-500.webp": [
+500,
+600
+],
+"sw/k6_5-900.webp": [
+900,
+1081
+],
+"sw/k6_6-500.webp": [
+500,
+600
+],
+"sw/k6_6-900.webp": [
+900,
+1081
+],
+"sw/live_a-1000.webp": [
+1000,
+562
+],
+"sw/live_a-1800.webp": [
+1800,
+1012
+],
+"sw/live_b-1000.webp": [
+1000,
+562
+],
+"sw/live_b-1800.webp": [
+1800,
+1012
+],
+"sw/live_c-1000.webp": [
+1000,
+562
+],
+"sw/live_c-1800.webp": [
+1800,
+1012
+],
+"sw/live_sim-1600.webp": [
+1600,
+900
+],
+"sw/loop_break-1600.webp": [
+1600,
+900
+],
+"sw/loop_inside-1600.webp": [
+1600,
+900
+],
+"sw/loop_vision-1600.webp": [
+1600,
+900
+],
+"test/board-1200.webp": [
+1200,
+1389
+],
+"test/board-700.webp": [
+700,
+810
+],
+"test/m3_1-1600.webp": [
+1600,
+2133
+],
+"test/m3_1-900.webp": [
+900,
+1200
+],
+"test/m3_2-1600.webp": [
+1600,
+2133
+],
+"test/m3_2-900.webp": [
+900,
+1200
+],
+"test/m3_3-1600.webp": [
+1600,
+2133
+],
+"test/m3_3-900.webp": [
+900,
+1200
+],
+"test/pins-1600.webp": [
+1600,
+2002
+],
+"test/pins-900.webp": [
+900,
+1126
+],
+"test/power-1400.webp": [
+1400,
+657
+],
+"test/power-800.webp": [
+800,
+375
+],
+"test/real2_break-1280.webp": [
+1280,
+720
+],
+"test/real2_clamp-1280.webp": [
+1280,
+720
+],
+"test/real2_insert-1280.webp": [
+720,
+1280
+],
+"test/real2_run-1280.webp": [
+1280,
+720
+],
+"test/real2_turn-1280.webp": [
+1280,
+720
+],
+"test/wiremap-1600.webp": [
+1600,
+1610
+],
+"test/wiremap-900.webp": [
+900,
+906
+]
+}
